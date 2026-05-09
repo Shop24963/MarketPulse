@@ -1,0 +1,14 @@
+{
+  "name": "marketpulse",
+  "version": "1.0.0",
+  "description": "MarketPulse - AI-Powered Indian Stock Market Intelligence Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run worker\"",
+    "server": "cd server && npm run dev",
+    "worker": "cd worker && npm run dev",
+    "client": "cd client && npm run dev"
+  },
+  "keywords": ["fintech", "stocks", "india", "nse", "bse", "ai", "trading"],
+  "author": "MarketPulse Team",
+  "license": "MIT"
+}
